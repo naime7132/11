@@ -1,0 +1,9 @@
+# Clone your repository
+git clone <your-repo-url>
+cd <your-project-name>
+
+# Install dependencies
+npm install
+
+# Build for production
+npm run build
